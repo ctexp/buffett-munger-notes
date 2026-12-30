@@ -8,7 +8,7 @@ import markdown
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
 eps = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
-eps.sort(key=lambda e: e["date"], reverse=True)
+eps.sort(key=lambda e: e.get("slug", e["date"]), reverse=True)
 
 CSS = """
 :root{--bg:#faf8f4;--fg:#22201c;--muted:#6b665c;--accent:#8a5a2b;--card:#fff;--border:#e5ded2}
@@ -44,12 +44,13 @@ for e in eps:
         audio_html = f"<div class='card'><div class='meta'>音频导读 · {e.get('audio_title','')}</div><audio controls preload='metadata' src='../{e['audio']}'></audio></div>"
     docs = "".join(f"<li><a href='{d['url']}'>{d['title']}</a>（{d['year']}，{d['words']:,} 词）</li>" for d in e["docs"])
     body = f"<p><a href='../index.html'>← 全部期数</a></p><header><h1>{e['title']}</h1><p class='meta'>{e['date']} · {e['theme']}</p></header>{audio_html}<div class='card'><div class='meta'>本期原文</div><ul>{docs}</ul></div><article>{html}</article><footer>笔记为中文概括与拆解，原文版权归作者与出版方所有，请通过上方链接阅读全文。</footer>"
-    (DIST / "episodes" / f"{e['date']}.html").write_text(page(e["title"], body), encoding="utf-8")
+    slug = e.get("slug", e["date"])
+    (DIST / "episodes" / f"{slug}.html").write_text(page(e["title"], body), encoding="utf-8")
     tags = "".join(f"<span class='tag'>{a}</span>" for a in e["authors"]) + f"<span class='tag'>{e['theme']}</span>"
-    cards.append(f"<div class='card' data-search='{e['title']} {e['theme']} {' '.join(d['title'] for d in e['docs'])}'><div class='meta'>{e['date']}</div><h2 style='margin:.2em 0'><a href='episodes/{e['date']}.html'>{e['title']}</a></h2><p>{e['summary']}</p><p>{tags}</p></div>")
+    cards.append(f"<div class='card' data-search='{e['title']} {e['theme']} {' '.join(d['title'] for d in e['docs'])}'><div class='meta'>{e['date']}</div><h2 style='margin:.2em 0'><a href='episodes/{slug}.html'>{e['title']}</a></h2><p>{e['summary']}</p><p>{tags}</p></div>")
     search_index.append({"date": e["date"], "title": e["title"], "text": notes_md})
 
-index_body = f"""<header><h1>芒格巴菲特精读库</h1><p>每周六精选 3 篇 Buffett / Munger，详细中文精读笔记 + 音频导读。原文来自 <a href='https://advantageousdivergence.com/'>advantageousdivergence.com</a>。</p></header>
+index_body = f"""<header><h1>芒格巴菲特精读库</h1><p>每天晨读、晚读各精选 3 篇 Buffett / Munger，详细中文精读笔记 + 音频导读。原文来自 <a href='https://advantageousdivergence.com/'>advantageousdivergence.com</a>。</p></header>
 <input type='search' id='q' placeholder='搜索期数、主题、篇名…'>
 <div id='list'>{''.join(cards)}</div>
 <footer>笔记为中文概括与拆解，只引用少量短句；原文版权归作者与出版方所有。</footer>
