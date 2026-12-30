@@ -1,1 +1,62 @@
-[{"audio":"audio/2026-12-27.mp3","audio_title":"芒格周日深挖导读：先有地图，再进森林","authors":["Munger"],"date":"2026-12-27","docs":[{"title":"A Lesson on Elementary, Worldly Wisdom","url":"https://advantageousdivergence.com/munger/#/doc/1994-04-14-usc-lesson-on-elementary-worldly-wisdom","words":14394,"year":1994},{"title":"The Psychology of Human Misjudgment","url":"https://advantageousdivergence.com/munger/#/doc/1994-10-06-psychology-of-human-misjudgment-transcript","words":11839,"year":1994}],"notes":"episodes/2026-12-27/notes.md","summary":"Worldly Wisdom 给工具箱，Psychology of Human Misjudgment 校准拿工具的人。先问激励，再问证据，最后问自己为什么现在特别想相信它。","theme":"思维模型与误判心理学","title":"芒格周日深挖：先有地图，再进森林"}]
+[
+  {
+    "audio": "audio/2026-12-27.mp3",
+    "audio_title": "芒格周日深挖导读：先有地图，再进森林",
+    "authors": [
+      "Munger"
+    ],
+    "date": "2026-12-27",
+    "docs": [
+      {
+        "title": "A Lesson on Elementary, Worldly Wisdom",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1994-04-14-usc-lesson-on-elementary-worldly-wisdom",
+        "words": 14394,
+        "year": 1994
+      },
+      {
+        "title": "The Psychology of Human Misjudgment",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1994-10-06-psychology-of-human-misjudgment-transcript",
+        "words": 11839,
+        "year": 1994
+      }
+    ],
+    "notes": "episodes/2026-12-27/notes.md",
+    "summary": "Worldly Wisdom 给工具箱，Psychology of Human Misjudgment 校准拿工具的人。先问激励，再问证据，最后问自己为什么现在特别想相信它。",
+    "theme": "思维模型与误判心理学",
+    "title": "芒格周日深挖：先有地图，再进森林"
+  },
+  {
+    "slug": "2026-12-30-am",
+    "date": "2026-12-30",
+    "title": "晨读：预期别跑在算术前面",
+    "theme": "宏观与市场预期",
+    "summary": "巴菲特 1999 年在泡沫高点算清回报天花板，2001 年复盘后视镜心理，芒格 2009 年追问危机中的制度失守。算术定上限，心理定路径，制度定下限。",
+    "authors": [
+      "Buffett",
+      "Munger"
+    ],
+    "docs": [
+      {
+        "title": "Mr. Buffett on the Stock Market (Fortune, November 22, 1999)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1999-11-22-mr-buffett-on-the-stock-market-fortune",
+        "words": 4306,
+        "year": 1999
+      },
+      {
+        "title": "Warren Buffett on the Stock Market (Fortune, December 10, 2001)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/2001-12-10-warren-buffett-on-the-stock-market-fortune",
+        "words": 4653,
+        "year": 2001
+      },
+      {
+        "title": "The Current Economic Crisis: Charlie Munger with Joseph Grundfest (Stanford video)",
+        "url": "https://advantageousdivergence.com/munger/#/doc/2009-stanford-current-economic-crisis-joseph-grundfest",
+        "words": 3290,
+        "year": 2009
+      }
+    ],
+    "notes": "episodes/2026-12-30-am/notes.md",
+    "audio": "audio/2026-12-30-am.mp3",
+    "audio_title": "晨读导读：预期别跑在算术前面"
+  }
+]
