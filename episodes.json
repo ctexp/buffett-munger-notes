@@ -92,5 +92,39 @@
     "notes": "episodes/2026-12-30-pm/notes.md",
     "audio": "audio/2026-12-30-pm.mp3",
     "audio_title": "晚读导读：先配得上你想要的，再谈你能走多远"
+  },
+  {
+    "slug": "2026-12-31-am",
+    "date": "2026-12-31",
+    "title": "晨读：规则要防人性，账本要去乐观",
+    "theme": "激励与治理",
+    "summary": "巴菲特 1991 年所罗门听证看危机后如何切分责任与打通信息，芒格 Wesco 1991 年股东信看平时如何把账讲诚实，芒格 2002 年会计短文看事前如何强制悲观、让造假变难。",
+    "authors": [
+      "Buffett",
+      "Munger"
+    ],
+    "docs": [
+      {
+        "title": "U.S. House Subcommittee on Telecommunications and Finance Testimony on Salomon Brothers and Government Securities",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1991-09-04-salomon-brothers-congressional-testimony",
+        "words": 9354,
+        "year": 1991
+      },
+      {
+        "title": "Wesco Financial Corporation Letter to Shareholders, 1991",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1992-03-09-wesco-letter-to-shareholders-1991",
+        "words": 2704,
+        "year": 1992
+      },
+      {
+        "title": "Optimism Has No Place in Accounting",
+        "url": "https://advantageousdivergence.com/munger/#/doc/2002-04-04-optimism-in-accounting",
+        "words": 661,
+        "year": 2002
+      }
+    ],
+    "notes": "episodes/2026-12-31-am/notes.md",
+    "audio": "audio/2026-12-31-am.mp3",
+    "audio_title": "晨读导读：规则要防人性，账本要去乐观"
   }
 ]
