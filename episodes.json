@@ -58,5 +58,39 @@
     "notes": "episodes/2026-12-30-am/notes.md",
     "audio": "audio/2026-12-30-am.mp3",
     "audio_title": "晨读导读：预期别跑在算术前面"
+  },
+  {
+    "slug": "2026-12-30-pm",
+    "date": "2026-12-30",
+    "title": "晚读：先配得上你想要的，再谈你能走多远",
+    "theme": "人生与职业：配得上、学得会、守得住",
+    "summary": "芒格 1998 年诊断专业人士的激励偏见与锤子倾向，2007 年讲先配得上、再终身学习，巴菲特补上内心记分牌与能力圈边界。品格定配不配，学习定能不能，边界定翻不翻车。",
+    "authors": [
+      "Munger",
+      "Buffett"
+    ],
+    "docs": [
+      {
+        "title": "The Need for More Multidisciplinary Skills from Professionals: Educational Implications",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1998-04-24-harvard-law-multidisciplinary-skills",
+        "words": 4080,
+        "year": 1998
+      },
+      {
+        "title": "USC Gould School of Law Commencement Address (book version)",
+        "url": "https://advantageousdivergence.com/munger/#/doc/2007-05-13-usc-law-commencement-book-version",
+        "words": 5147,
+        "year": 2007
+      },
+      {
+        "title": "Warren Buffett's Essay in Getting There: A Book of Mentors",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/2015-04-getting-there-a-book-of-mentors-essay",
+        "words": 3189,
+        "year": 2015
+      }
+    ],
+    "notes": "episodes/2026-12-30-pm/notes.md",
+    "audio": "audio/2026-12-30-pm.mp3",
+    "audio_title": "晚读导读：先配得上你想要的，再谈你能走多远"
   }
 ]
