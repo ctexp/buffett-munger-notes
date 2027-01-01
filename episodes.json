@@ -126,5 +126,39 @@
     "notes": "episodes/2026-12-31-am/notes.md",
     "audio": "audio/2026-12-31-am.mp3",
     "audio_title": "晨读导读：规则要防人性，账本要去乐观"
+  },
+  {
+    "slug": "2026-12-31-pm",
+    "date": "2026-12-31",
+    "title": "晚读：从 GEICO 到可口可乐，好生意要少折腾地长久拿",
+    "theme": "投资框架：好生意、成本与耐心",
+    "summary": "21 岁的巴菲特在行业低谷认出 GEICO 的直销低成本优势；37 年后它已是伯克希尔永久持仓，1988 年股东信讲好生意、好经理人与长久持有；芒格用 3% 成本算术证明层层顾问与频繁交易注定跑输。识别、持有、少折腾，是一条完整的链。",
+    "authors": [
+      "Buffett",
+      "Munger"
+    ],
+    "docs": [
+      {
+        "title": "The Security I Like Best: Government Employees Insurance Co. (GEICO) (December 6, 1951)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1951-12-06-the-security-i-like-best-geico",
+        "words": 957,
+        "year": 1951
+      },
+      {
+        "title": "Berkshire Hathaway Shareholder Letter (1988)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1989-02-28-berkshire-hathaway-shareholder-letter-1988",
+        "words": 11592,
+        "year": 1989
+      },
+      {
+        "title": "Investment Practices of Leading Charitable Foundations",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1998-10-14-investment-practices-of-charitable-foundations",
+        "words": 2727,
+        "year": 1998
+      }
+    ],
+    "notes": "episodes/2026-12-31-pm/notes.md",
+    "audio": "audio/2026-12-31-pm.mp3",
+    "audio_title": "晚读导读：从 GEICO 到可口可乐，好生意要少折腾地长久拿"
   }
 ]
