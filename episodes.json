@@ -160,5 +160,39 @@
     "notes": "episodes/2026-12-31-pm/notes.md",
     "audio": "audio/2026-12-31-pm.mp3",
     "audio_title": "晚读导读：从 GEICO 到可口可乐，好生意要少折腾地长久拿"
+  },
+  {
+    "slug": "2027-01-01-am",
+    "date": "2027-01-01",
+    "title": "晨读：年初先定标尺，再让复利说话",
+    "theme": "合伙人时代：标尺、保守与复利",
+    "summary": "巴菲特 1962 年合伙人信定标尺：评价基准事前写明、下跌市见真章，并分三类持仓；1963 年信把标尺升级为七条基本规则，只承诺方法与利益一致，用复利表与 Dempster 改造案例落地；芒格 Blue Chip 1977 年信拆利润的经营与一次性成分，为 Buffalo Evening News 做短期痛苦、长期必需的周日版改变。",
+    "authors": [
+      "Buffett",
+      "Munger"
+    ],
+    "docs": [
+      {
+        "title": "Buffett Partnership Letter (1962-01-24)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1962-01-24-buffett-partnership-letter",
+        "words": 4449,
+        "year": 1962
+      },
+      {
+        "title": "Buffett Partnership Letter (1963-01-18)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1963-01-18-buffett-partnership-letter",
+        "words": 5569,
+        "year": 1963
+      },
+      {
+        "title": "Blue Chip Stamps: 1977 Letter to Stockholders",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1978-02-24-blue-chip-stamps-stockholder-letter-1977",
+        "words": 4218,
+        "year": 1978
+      }
+    ],
+    "notes": "episodes/2027-01-01-am/notes.md",
+    "audio": "audio/2027-01-01-am.mp3",
+    "audio_title": "晨读导读：年初先定标尺，再让复利说话"
   }
 ]
