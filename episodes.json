@@ -228,5 +228,39 @@
     "notes": "episodes/2027-01-01-pm/notes.md",
     "audio": "audio/2027-01-01-pm.mp3",
     "audio_title": "晚读导读：利润从哪来——商誉、特许权与被保险的冒险"
+  },
+  {
+    "slug": "2027-01-02-am",
+    "date": "2027-01-02",
+    "title": "晨读：新年第一课——先别做蠢事，再谈赚钱",
+    "theme": "新年第一课：先别做蠢事，再谈赚钱",
+    "summary": "巴菲特 1977 年算清通胀与税如何吃光股票的真实回报：总体票息粘性约 12%，税后约 7%，通胀再扣 7% 近乎归零。芒格 1986 年毕业演讲反列痛苦处方——化学依赖、嫉妒、怨恨、不可靠；1996 年用虚构可口可乐演示大决策、数字流利、逆向与心理组合。先防自毁，再算真实账，最后谈创造。",
+    "authors": [
+      "Buffett",
+      "Munger"
+    ],
+    "docs": [
+      {
+        "title": "How Inflation Swindles the Equity Investor (Fortune, May 1977)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1977-05-how-inflation-swindles-the-equity-investor-fortune",
+        "words": 6901,
+        "year": 1977
+      },
+      {
+        "title": "Harvard School Commencement Speech",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1986-06-13-harvard-school-commencement-speech",
+        "words": 2175,
+        "year": 1986
+      },
+      {
+        "title": "Practical Thought about Practical Thought?",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1996-07-20-practical-thought-about-practical-thought",
+        "words": 5084,
+        "year": 1996
+      }
+    ],
+    "notes": "episodes/2027-01-02-am/notes.md",
+    "audio": "audio/2027-01-02-am.mp3",
+    "audio_title": "晨读导读：新年第一课——先别做蠢事，再谈赚钱"
   }
 ]
