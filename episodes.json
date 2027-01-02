@@ -194,5 +194,39 @@
     "notes": "episodes/2027-01-01-am/notes.md",
     "audio": "audio/2027-01-01-am.mp3",
     "audio_title": "晨读导读：年初先定标尺，再让复利说话"
+  },
+  {
+    "slug": "2027-01-01-pm",
+    "date": "2027-01-01",
+    "title": "晚读：利润从哪来——商誉、特许权与被保险的冒险",
+    "theme": "企业经济学：商誉、特许权与激励",
+    "summary": "巴菲特 1983 年股东信以 See's 为例区分经济商誉与会计商誉，轻资产特许权在通胀中不断送礼；芒格 Wesco 1983 年信是反面教材——存款保险加利率放开奖励冒险，只能缩帆航行；芒格 1971 年印花信则区分靠效率挣来的特许权与靠排他圈来的特许权。三篇同问：利润从哪来，扣掉风险后归谁。",
+    "authors": [
+      "Buffett",
+      "Munger"
+    ],
+    "docs": [
+      {
+        "title": "Berkshire Hathaway Shareholder Letter (1983)",
+        "url": "https://advantageousdivergence.com/buffett/#/doc/1984-03-14-berkshire-hathaway-shareholder-letter-1983",
+        "words": 11393,
+        "year": 1984
+      },
+      {
+        "title": "Wesco Financial Corporation Letter to Shareholders, 1983",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1984-02-03-wesco-letter-to-shareholders-1983",
+        "words": 3074,
+        "year": 1984
+      },
+      {
+        "title": "Letter to Senator Anthony C. Beilenson on the Economics of Trading Stamps",
+        "url": "https://advantageousdivergence.com/munger/#/doc/1971-03-letter-to-anthony-beilenson-on-trading-stamps",
+        "words": 1767,
+        "year": 1971
+      }
+    ],
+    "notes": "episodes/2027-01-01-pm/notes.md",
+    "audio": "audio/2027-01-01-pm.mp3",
+    "audio_title": "晚读导读：利润从哪来——商誉、特许权与被保险的冒险"
   }
 ]
